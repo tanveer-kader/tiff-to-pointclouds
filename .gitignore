@@ -1,0 +1,8 @@
+# Images and point clouds
+images/
+converted_images_ply/
+converted_images_pcd/
+*.tiff
+*.tif
+*.ply
+*.pcd
