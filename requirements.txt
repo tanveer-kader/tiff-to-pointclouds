@@ -1,0 +1,11 @@
+numpy
+opencv-python
+Pillow
+matplotlib
+scipy
+open3d
+scikit-learn
+torch
+torchvision
+torchaudio
+notebook
